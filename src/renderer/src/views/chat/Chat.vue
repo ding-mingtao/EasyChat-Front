@@ -99,6 +99,12 @@
   ></ChatGroupDetail>
 </template>
 
+<script>
+export default {
+  name: 'chat'
+}
+</script>
+
 <script setup>
 defineOptions({ name: 'chat' })
 import SearchResult from './SearchResult.vue'
